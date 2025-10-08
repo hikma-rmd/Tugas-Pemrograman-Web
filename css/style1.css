@@ -74,7 +74,7 @@ header nav ul li a:hover {
 
 /* ===== HERO SECTION ===== */
 #hero {
-    background: url(../resource/download.jpeg) center/cover no-repeat;
+    background: url('https://raw.githubusercontent.com/hikma-rmd/Tugas-Pemrograman-Web/main/resource/download.jpeg') center/cover no-repeat;
     height: 80vh;
     display: flex;
     align-items: center;
@@ -155,3 +155,4 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
