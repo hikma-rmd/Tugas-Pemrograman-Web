@@ -1,0 +1,157 @@
+/* ====== GLOBAL ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== HEADER / NAVBAR ====== */
+header {
+    background-color: rgba(255, 255, 255, 0.95);  /* putih sedikit transparan */
+    backdrop-filter: blur(8px);                   /* efek kaca buram */
+    color: #333;
+    padding: 1rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Logo kiri */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3a3532;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Menu navigasi */
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+/* Garis pemisah antar menu */
+header nav ul li {
+    border-right: 1px dotted rgba(0, 0, 0, 0.15);
+    padding-right: 1.2rem;
+}
+
+header nav ul li:last-child {
+    border-right: none;
+}
+
+/* Link navigasi */
+header nav ul li a {
+    display: inline-block;
+    padding: 10px 18px;
+    color: #3d3937;
+    font-size: 1rem;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* ===== HOVER EFFECT ===== */
+/* Warna dasar hover: gradasi coklat kopi keemasan */
+header nav ul li a:hover {
+    color: #fff;
+    background: linear-gradient(135deg, #b5895b, #7a5230);
+    box-shadow: 0 4px 10px rgba(122, 82, 48, 0.3);
+    transform: translateY(-2px);
+}
+
+/* ===== HERO SECTION ===== */
+#hero {
+    background: url(../resource/download.jpeg) center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    margin-top: -2px;
+}
+
+/* overlay hitam transparan */
+#hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* teks hero */
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin: 10px 0;
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+/* ===== SECTION UMUM ===== */
+section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* ===== MENU SECTION ===== */
+.menu-item img {
+    max-width: 40%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== HOURS SECTION ===== */
+#hours {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+#hours p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #3d3937;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    width: 100%;
+}
